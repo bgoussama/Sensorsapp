@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reconnaissance d'activité"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:paddingBottom="24dp" />
+
+    <TextView
+        android:id="@+id/axis_x"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="X: 0.00"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/axis_y"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Y: 0.00"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/axis_z"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Z: 0.00"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/magnitude"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Magnitude: 0.00"
+        android:textSize="20sp"
+        android:paddingTop="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Activité détectée :"
+        android:textSize="18sp"
+        android:paddingTop="32dp" />
+
+    <TextView
+        android:id="@+id/activity_detected"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inconnue"
+        android:textSize="32sp"
+        android:textColor="@android:color/holo_orange_dark"
+        android:textStyle="bold"
+        android:paddingTop="8dp" />
+
+</LinearLayout>
